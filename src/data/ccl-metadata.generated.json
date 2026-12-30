@@ -1,10 +1,10 @@
 {
   "schemaVersion": "rulix.ccl-index/v3",
-  "snapshotId": "ecfr-ccl-2026-07-30-a1bd7cb24965",
-  "checksum": "fb79dddc8d4a4e6e28d4a7f83f0df113670025462d61677f82684c8679c2ee96",
-  "pointInTimeDate": "2026-07-30",
-  "effectiveAt": "2026-07-23",
-  "currentThrough": "2026-07-30",
-  "entryCount": 637,
+  "snapshotId": "ecfr-ccl-2026-12-28-e1fadba2c32c",
+  "checksum": "c9796d573c09df5de25596a4188325523b13f0b0ea34d1616b5dbb67761bbf24",
+  "pointInTimeDate": "2026-12-28",
+  "effectiveAt": "2026-12-21",
+  "currentThrough": "2026-12-28",
+  "entryCount": 640,
   "reviewStatus": "pending_review"
 }
